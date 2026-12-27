@@ -17,6 +17,6 @@ If you'd like to dive into the details, check out the main publications from thi
 
 <div class="row justify-content-sm-center">
   <div class="col-sm-6">
-    {% include figure.liquid path="assets/img/optofusi.jpg" title="A fruit fly walking" class="img-fluid rounded z-depth-1" %}
+    {% include figure.liquid path="assets/img/optofusi.jpg" title="Combining optogenetics and functional ultrasound imaging" class="img-fluid rounded z-depth-1" %}
   </div>
 </div>
