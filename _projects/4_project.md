@@ -2,7 +2,7 @@
 layout: page
 title: Outreach
 description: Building neuroscience community across continents, one workshop at a time
-img: assets/img/nencki.jpg
+img: assets/img/paris-open-lab.png
 importance: 3
 category: fun
 ---
@@ -16,7 +16,9 @@ Alongside the flagship events — like the [Transatlantic Behavioral Neuroscienc
 - [Decoding the brain: from methods to meaning](https://nenckiopenlab.org/decoding/)
 - [Back to basics: what is a neuron?](https://nenckiopenlab.org/neuron/) — a new series.
 
-We are preparing new things in Paris! If you're interested in organizing something together or just discussing, just [drop me a line](mailto:anna.chrzanowska@icm-institute.org).
+We have now started [Paris Open Lab](https://parisopenlab.github.io/parisopenlab/), the Paris node of the network and a home for these activities. And we have just received a grant to organize our next Workshop of Ideas: **Connectome – and then what?** More details soon!
+
+If you're interested in organizing something together or just discussing, just [drop me a line](mailto:anna.chrzanowska@icm-institute.org).
 
 <div class="row justify-content-sm-center">
   <div class="col-sm-6 mt-3 mt-md-0">
